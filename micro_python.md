@@ -1,0 +1,37 @@
+# Micro Python リファレンス for AIミニ四駆キット
+
+Micro Pythonのコードから使用する特殊なモジュールについて解説します。Micro Python標準のarrayやmath等は使用可能です。詳しいリファレンスは[本家](https://docs.micropython.org/en/latest/library/index.html#python-standard-libraries-and-micro-libraries)をご参照ください。
+時間に関するモジュール(utime等）は現時点ではサポートされておらず、マシンの制御タイミングを生成する為には後述するMachineクラスが持つセンサー同期メソッドを利用することを強く推奨しています。
+
+## mini4wd　モジュール
+mini4wd モジュールは、ミニ四駆をPythonのコードで制御することを目的としたモジュールです。
+このモジュールは、[Machineクラス](https://github.com/aks3g/ai_mini_4wd_kit/wiki/machine_class)というミニ四駆を操作するためのクラスを提供します。
+
+### Machineクラスメソッド一覧
+| メソッド名 | 概要 | 
+|:-----------|:------------|
+| led | オンボードLEDを点灯/消灯する |
+| sw | オンボードスイッチの操作を行う |
+| setDuty | モータードライバへの指令値を設定する |
+| setRpm | PID制御で回転数を制御するときの目標値を回転数で設定する |
+| setSpeed | PID制御で回転数を制御するときの目標値を時速で設定する |
+| setTireSize | マシンのタイヤサイズを設定する |
+| setGainKp | PID制御の比例ゲインを設定 |
+| setGainKi | PID制御の積分ゲインを設定 |
+| setGainKd | PID制御の微分ゲインを設定 |
+| grab | 次のセンサデータが来るまで待って、新しいセンサデータを使えるようにする |
+| getAx | X軸加速度の値を取得 |
+| getAy | Y軸加速度の値を取得 |
+| getAz | Z軸加速度の値を取得 |
+| getRoll | Roll方向の角速度の値を取得 |
+| getPitch | Pitch方向の角速度の値を取得 |
+| getYaw | Yaw方向の角速度の値を取得 |
+| getSpeed | 現在のミニ四駆の走行速度を時速で返します |
+| getRom | 車軸の回転数をrpmで返します |
+| getVbat | バッテリ電圧をmV単位で返します |
+| getMotorCurrent | モーターに供給されている電流値をmA単位で返します |
+| waitIntTrig | 車軸が回転するまでブロッキングで待ちます |
+| waitExtTrig | 光センサが受光するまでブロッキングで待ちます |
+| checkExtTrig | 光センサが受講したかどうかをチェックします |
+
+
