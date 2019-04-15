@@ -2,10 +2,10 @@
 PID制御で使用する比例ゲインを設定するメソッド。
 
 ## 定義
-`def setTireSize(tireSize_mm)`
+`def setGainKp(Gain)`
 
 ## 引数
-1. tireSize_mm - タイヤの直径をmm単位で指定します
+1. Gain - 設定するゲイン
 
 ## 戻り値
 なし
