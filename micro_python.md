@@ -10,9 +10,9 @@ mini4wd モジュールは、ミニ四駆をPythonのコードで制御するこ
 ### Machineクラスメソッド一覧
 | メソッド名 | 概要 | 
 |:-----------|:------------|
-| led | オンボードLEDを点灯/消灯する |
-| sw | オンボードスイッチの操作を行う |
-| setDuty | モータードライバへの指令値を設定する |
+| [led](https://github.com/aks3g/ai_mini_4wd_kit/wiki/micro_python_led) | オンボードLEDを点灯/消灯する |
+| [sw](https://github.com/aks3g/ai_mini_4wd_kit/wiki/micro_python_sw) | オンボードスイッチの操作を行う |
+| [setDuty](https://github.com/aks3g/ai_mini_4wd_kit/wiki/micro_python_setDuty)| モータードライバへの指令値を設定する |
 | setRpm | PID制御で回転数を制御するときの目標値を回転数で設定する |
 | setSpeed | PID制御で回転数を制御するときの目標値を時速で設定する |
 | setTireSize | マシンのタイヤサイズを設定する |
