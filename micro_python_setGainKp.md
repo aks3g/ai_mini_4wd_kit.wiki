@@ -17,6 +17,11 @@ PID制御で使用する比例ゲインを設定するメソッド。
 import mini4wd
 
 m=mini4wd.Machine()
+
+m.setGainKp(0.1)
+m.setGainKi(0.01)
+m.setGainKd(0.02)
+
 m.setTireSize(31)
 
 while True:
