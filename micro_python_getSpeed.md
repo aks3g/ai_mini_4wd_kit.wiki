@@ -2,7 +2,7 @@
 [grab()](https://github.com/aks3g/ai_mini_4wd_kit/wiki/micro_python_grab)で更新したセンサデータのうち、ミニ四駆の速度をkm/h単位で返します。このメソッドを使用するためには、[setTireSize](https://github.com/aks3g/ai_mini_4wd_kit/wiki/micro_python_setTireSize)を用いてあらかじめタイヤサイズを設定しておく必要があります。
 
 ## 定義
-`def setTireSize()`
+`def getSpeed()`
 
 ## 引数
 なし
