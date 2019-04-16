@@ -39,3 +39,20 @@ AIミニ四駆キットは走行中に通信を行う手段を提供していま
 
 ### 戻り値
 なし
+
+-------
+## aiMini4wdGetBatteryVoltage
+バッテリ電圧を取得する関数です
+
+### 定義
+int aiMini4wdGetBatteryVoltage(float *voltage_mV);
+
+### 説明
+AIミニ四駆キットで計測したバッテリ電圧をmV単位で返します。
+
+### 引数
+1. voltage_mV: 計測されたバッテリ電圧を格納するためのポインタ
+
+### 戻り値
+* AI_OK - 成功
+* その他 - 何らかのエラー
