@@ -21,6 +21,7 @@ m=mini4wd.Machine()
 
 cnt = 0
 while cnt < 104:
+    cnt = cnt + 1
     m.grab()
     print(str(m.getYaw()))
 
