@@ -3,6 +3,11 @@
 Micro Pythonのコードから使用する特殊なモジュールについて解説します。Micro Python標準のarrayやmath等は使用可能です。詳しいリファレンスは[本家](https://docs.micropython.org/en/latest/library/index.html#python-standard-libraries-and-micro-libraries)をご参照ください。
 時間に関するモジュール(utime等）は現時点ではサポートされておらず、マシンの制御タイミングを生成する為には後述するMachineクラスが持つセンサー同期メソッドを利用することを強く推奨しています。
 
+## 標準出力
+micro Pythonスクリプト内でprint 関数を用いて標準出力を行った場合、メモリカード内にLOGxxx.txt(xxxは通し番号)というログファイルが生成され、その中に記録されます。
+
+ログファイルは、定期的に（512Byteごとに）書き込みが実施され、スクリプト実行が終了した時点でファイルがCloseされます。
+
 ## mini4wd　モジュール
 mini4wd モジュールは、ミニ四駆をPythonのコードで制御することを目的としたモジュールです。
 このモジュールは、[Machineクラス](https://github.com/aks3g/ai_mini_4wd_kit/wiki/machine_class)というミニ四駆を操作するためのクラスを提供します。
