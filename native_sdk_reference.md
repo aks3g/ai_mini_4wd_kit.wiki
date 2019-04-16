@@ -4,7 +4,7 @@
 ライブラリ初期化関数です
 
 ### 定義
-int aiMini4wdInitialize(uint32_t flags);
+`int aiMini4wdInitialize(uint32_t flags);`
 
 ### 説明
 AIミニ四駆のネイティブSDKの機能を利用するには、まずこの関数を呼ぶ必要があります。
@@ -28,7 +28,7 @@ AIミニ四駆のネイティブSDKの機能を利用するには、まずこの
 システム側に何らかのエラーを（ユーザ側が）提示する関数です。
 
 ### 定義
-void aiMini4wdSetErrorStatus(int status);
+`void aiMini4wdSetErrorStatus(int status);`
 
 ### 説明
 AIミニ四駆キットは走行中に通信を行う手段を提供していません。
@@ -45,7 +45,7 @@ AIミニ四駆キットは走行中に通信を行う手段を提供していま
 バッテリ電圧を取得する関数です
 
 ### 定義
-int aiMini4wdGetBatteryVoltage(float *voltage_mV);
+`int aiMini4wdGetBatteryVoltage(float *voltage_mV);`
 
 ### 説明
 AIミニ四駆キットで計測したバッテリ電圧をmV単位で返します。
@@ -62,7 +62,7 @@ AIミニ四駆キットで計測したバッテリ電圧をmV単位で返しま�
 デバッグ用printf 
 
 ### 定義
-int aiMini4wdDebugPrintf(const char *format, ...);
+`int aiMini4wdDebugPrintf(const char *format, ...);`
 
 ### 説明
 AIミニ四駆キットの外部シリアルに対してデバッグプリントを出すためのprintf関数です。この関数を使用するためには、aiMini4wdInitialize()で初期化を行う際に、AI_MINI_4WD_INIT_FLAG_USE_DEBUG_PRINTを指定しておく必要があります。
@@ -79,7 +79,7 @@ AIミニ四駆キットの外部シリアルに対してデバッグプリント
 デバッグ文字列の出力関数
 
 ### 定義
-int aiMini4wdDebugPuts(const char *str, size_t len);
+`int aiMini4wdDebugPuts(const char *str, size_t len);`
 
 ### 説明
 外部シリアルに対してデバッグ出力を出します。文字列と、その長さを指定して出力するため、NULL終端は必要ありません。
