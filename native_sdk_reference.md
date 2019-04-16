@@ -56,3 +56,37 @@ AIミニ四駆キットで計測したバッテリ電圧をmV単位で返しま�
 ### 戻り値
 * AI_OK - 成功
 * その他 - 何らかのエラー
+
+-------
+## aiMini4wdDebugPrintf
+デバッグ用printf 
+
+### 定義
+int aiMini4wdDebugPrintf(const char *format, ...);
+
+### 説明
+AIミニ四駆キットの外部シリアルに対してデバッグプリントを出すためのprintf関数です。この関数を使用するためには、aiMini4wdInitialize()で初期化を行う際に、AI_MINI_4WD_INIT_FLAG_USE_DEBUG_PRINTを指定しておく必要があります。
+
+
+### 引数
+1. printf形式の書式付文字列
+
+### 戻り値
+* 出力した文字列数
+
+-------
+## aiMini4wdDebugPuts
+デバッグ文字列の出力関数
+
+### 定義
+int aiMini4wdDebugPuts(const char *str, size_t len);
+
+### 説明
+外部シリアルに対してデバッグ出力を出します。文字列と、その長さを指定して出力するため、NULL終端は必要ありません。
+
+### 引数
+1. str - 文字列が入った配列
+2. len - 文字列長
+
+### 戻り値
+* AI_OK - 成功
