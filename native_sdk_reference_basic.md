@@ -10,7 +10,7 @@ SDKで用意されている関数のリファレンスです。
 |[aiMini4wdSetErrorStatus](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdseterrorstatus) | エラー状態の設定 |
 |[aiMini4wdGetBatteryVoltage](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdgetbatteryvoltage) | バッテリ電圧の取得 |
 |[aiMini4wdDebugPrintf](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wddebugprintf)| デバッグ用printf |
-|[aiMini4wdDebugPuts](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wddebugputs)| デバッグ用puts |
+|[aiMini4wdDebugPuts](#aimini4wddebugputs)| デバッグ用puts |
 
 -------
 ## aiMini4wdInitialize
