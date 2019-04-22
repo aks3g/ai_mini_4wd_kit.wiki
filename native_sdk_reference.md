@@ -1,4 +1,31 @@
 # AIミニ四駆ネイティブSDK　関数リファレンスマニュアル
+SDKで用意されている関数のリファレンスです。
+
+## 関数一覧
+基礎的な処理
+
+| 名前 | 概要 |
+|:-----|:-----|
+|[aiMini4wdInitialize](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdinitialize) | ライブラリの初期化 | 
+|[aiMini4wdSetErrorStatus](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdseterrorstatus) | エラー状態の設定 |
+|[aiMini4wdGetBatteryVoltage](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdgetbatteryvoltage) | バッテリ電圧の取得 |
+|[aiMini4wdDebugPrintf](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wddebugprintf)| デバッグ用printf |
+|[aiMini4wdDebugPuts](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wddebugputs)| デバッグ用puts |
+
+HID処理用関数
+
+|名前|概要|
+|:----|:----|
+|[aiMini4wdSetLedPattern](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdsetledpattern)|点灯させるLEDをビットマップで指定する|
+|[aiMini4wdClearLedPattern](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdclearledpattern)|消灯させるLEDをビットマップで指定する|
+|[aiMini4wdToggleLedPattern](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdtoggleledpattern)|点灯/消灯を切り換えるLEDをビットマップで指定する|
+|[aiMini4wdPrintLedPattern](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdprintledpattern)|点灯消灯をビットマップで指定する|
+|[aiMini4wdGetSwitchStatus](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdgetswitchstatus)|スイッチの状態（Assert/Negate）を取得する|
+|[aiMini4wdRegisterSwitchCb](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdregisterswitchcb)|スイッチがおされたときに実行されるコールバック関数を登録する|
+|[aiMini4wdRegisterOnStartCb](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdregisteronstartcb)| 車軸が回ったときに実行されるコールバック関数の登録 |
+|[aiMini4wdRegisterExtInterrupt](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdregisterextinterrupt)| 赤外受光部が受光した際に実行されるコールバック関数の登録 |
+
+
 -------
 ## aiMini4wdInitialize
 ライブラリ初期化関数です
