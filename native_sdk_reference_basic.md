@@ -6,11 +6,11 @@ SDKで用意されている関数のリファレンスです。
 
 | 名前 | 概要 |
 |:-----|:-----|
-|[aiMini4wdInitialize](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdinitialize) | ライブラリの初期化 | 
-|[aiMini4wdSetErrorStatus](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdseterrorstatus) | エラー状態の設定 |
-|[aiMini4wdGetBatteryVoltage](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wdgetbatteryvoltage) | バッテリ電圧の取得 |
-|[aiMini4wdDebugPrintf](https://github.com/aks3g/ai_mini_4wd_kit/wiki/native_sdk_reference#aimini4wddebugprintf)| デバッグ用printf |
-|[aiMini4wdDebugPuts](#aimini4wddebugputs)| デバッグ用puts |
+|[aiMini4wdInitialize](#aimini4wdinitialize) | ライブラリの初期化 | 
+|[aiMini4wdSetErrorStatus](#aimini4wdseterrorstatus) | エラー状態の設定 |
+|[aiMini4wdGetBatteryVoltage](#aimini4wdgetbatteryvoltage) | バッテリ電圧の取得 |
+|[aiMini4wdDebugPrintf](#aimini4wddebugprintf)| デバッグ用printf |
+|[aiMini4wdDebugPuts](#aiMini4wdDebugPuts)| デバッグ用puts |
 
 -------
 ## aiMini4wdInitialize
